@@ -1,0 +1,17 @@
+Artbitrary server-side software for shogi "tournaments"
+
+Inspirations among chess engines: TSCP, SPEAR
+
+Game representation:
+- 9x9 Mailbox
+- 13x11 Mailbox (wirh "off board" -1 squares)
+- Piece-Lists (2 InHand)
+
+Evaluation:
+- SEE / SUPER SOMA (buggy mailbox implementation)
+
+Moves generator:
+offset moves generator
+
+Protocol:
+USI (Universal Shogi interface)

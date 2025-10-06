@@ -1,4 +1,4 @@
-Artbitrary server-side software for shogi "tournaments"
+Shogi chess engine.
 
 Inspirations among chess engines: TSCP, SPEAR
 
